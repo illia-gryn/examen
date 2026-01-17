@@ -1,0 +1,739 @@
+@charset "UTF-8";
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  font-family: Rufina, Lato, Inter, sans-serif;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1440px;
+  padding: 0 90px;
+}
+
+.reservation {
+  background-color: #ebf0e4;
+}
+
+.header {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 10;
+}
+
+.header-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  height: 155px;
+}
+
+.logo img {
+  height: 75px;
+}
+
+nav ul {
+  display: flex;
+  align-items: center;
+  list-style: none;
+  gap: 40px;
+}
+
+nav ul li,
+nav ul li a {
+  color: #fff;
+  font-weight: 400;
+  font-family: Inter;
+  text-decoration: none;
+}
+
+/* ===== Tablets ===== */
+@media (max-width: 1024px) {
+  .header-inner {
+    height: 120px;
+    padding: 0 20px;
+  }
+  .logo img {
+    height: 60px;
+  }
+  nav ul {
+    gap: 25px;
+  }
+  nav ul li,
+  nav ul li a {
+    font-size: 16px;
+  }
+}
+@media (max-width: 1024px) {
+  .header {
+    height: 120px;
+    padding-top: 20px;
+  }
+  .logo img {
+    height: 65px;
+  }
+  nav ul {
+    gap: 20px; /* менші відступи */
+  }
+  nav ul li,
+  nav ul li a {
+    font-size: 18px; /* більший текст */
+  }
+}
+@media (max-width: 768px) {
+  .header {
+    align-items: flex-start;
+    height: auto;
+    padding-top: 20px;
+  }
+  .logo img {
+    height: 75px;
+  }
+  nav ul {
+    flex-direction: column; /* home / reservation / phone вертикально */
+    align-items: flex-end; /* вирівнювання по правому краю */
+    gap: 10px;
+  }
+  nav ul li,
+  nav ul li a {
+    font-size: 16px;
+    text-align: right;
+  }
+}
+.contact-hero {
+  background-image: url("../imgs/backround.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  color: #fff;
+  padding-top: 300px;
+  max-height: 810px;
+}
+
+.hero-content {
+  display: grid;
+  grid-template-columns: 1fr 520px;
+  gap: 25px;
+  max-height: 100%;
+}
+
+.hero-left {
+  max-width: 686px;
+}
+
+.hero-left h1 {
+  font-size: 85px;
+  font-family: Rufina, serif;
+  margin-bottom: 38px;
+}
+
+.hero-left p {
+  font-size: 24px;
+  font-family: Rufina, sans-serif;
+  font-weight: bold;
+}
+
+.hero-right {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  row-gap: 30px;
+  column-gap: 100px;
+  align-self: end;
+  max-width: 520px;
+  margin-top: 275px;
+}
+
+.info {
+  grid-column: 1/4;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  align-items: center;
+}
+
+.info h4 {
+  grid-column: 1;
+  font-size: 24px;
+  font-family: Rufina, serif;
+}
+
+.info span {
+  grid-column: 3;
+  text-align: right;
+  font-size: 16px;
+  font-family: Lato, sans-serif;
+}
+
+/* ===== LINE ===== */
+.line-hero {
+  grid-column: 1/4;
+  grid-row: 2;
+  border-top: 1px dashed #fff;
+}
+
+/* ===== BOTTOM GRID ===== */
+.open-time {
+  grid-column: 1/4;
+  grid-row: 3;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 100px;
+  margin-bottom: 100px;
+}
+
+.time-item span {
+  display: block;
+  font-family: Lato, sans-serif;
+  font-size: 16px;
+  margin-bottom: 8px;
+  font-weight: 200;
+}
+
+@media (max-width: 768px) {
+  .hero-left {
+    max-width: 100%;
+    margin: 0 auto;
+    text-align: center;
+  }
+  .hero-left h1 {
+    font-size: 34px;
+    line-height: 1.1;
+    margin-bottom: 12px;
+  }
+  .hero-left p {
+    font-size: 15px;
+    line-height: 1.5;
+    margin: 0 auto 20px;
+    font-weight: 400;
+  }
+  .hero-right {
+    grid-template-columns: 1fr;
+    row-gap: 20px;
+    margin-top: 0;
+    justify-items: center;
+    text-align: center;
+  }
+  .info {
+    display: block;
+  }
+  .info h4 {
+    font-size: 26px;
+    margin-bottom: 6px;
+  }
+  .info span {
+    font-size: 14px;
+  }
+  /* 🔹 Повертаємо лінію */
+  .line-hero {
+    width: 100%;
+    max-width: 280px;
+    border-top: 1px dashed #fff;
+    margin: 16px auto;
+  }
+  /* 🔹 Робимо Brunch · Lunch · Dinner в один рядок */
+  .open-time {
+    display: flex;
+    justify-content: center;
+    gap: 16px;
+    margin-bottom: 40px;
+  }
+  .time-item span:first-child {
+    font-size: 14px;
+    font-weight: 400;
+  }
+}
+@media (max-width: 1024px) {
+  .hero-content {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  .hero-left h1 {
+    font-size: 64px;
+  }
+  .hero-left p {
+    font-size: 22px;
+  }
+  .hero-right {
+    margin-top: 0;
+    max-width: 520px;
+    justify-self: center;
+  }
+}
+.email-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 150px;
+  margin-top: 200px;
+}
+
+.email-left {
+  width: 100%;
+}
+
+.email-right {
+  display: flex;
+  align-items: flex-start;
+  padding-top: 280px;
+}
+
+.contact-email {
+  max-width: 380px;
+  font-family: Rufina, sans-serif;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #233000;
+}
+
+.contact-email span {
+  color: #9caa00;
+}
+
+@media (max-width: 1024px) {
+  .email-content {
+    grid-template-columns: 1fr 1fr; /* зліва / справа */
+    gap: 50px;
+    margin-top: 120px;
+    align-items: center;
+  }
+  .email-left img {
+    width: 100%;
+    max-width: 380px;
+    display: block;
+  }
+  .email-right {
+    padding-top: 0;
+  }
+  .contact-email {
+    font-size: 20px;
+    max-width: 380px;
+    line-height: 1.4;
+  }
+}
+@media (max-width: 768px) {
+  .email-content {
+    grid-template-columns: 1fr 1fr; /* теж зліва / справа */
+    gap: 20px;
+    margin-top: 80px;
+    align-items: center;
+  }
+  .email-left img {
+    width: 100%;
+    max-width: 160px;
+    display: block;
+  }
+  .email-right {
+    padding-top: 0;
+  }
+  .contact-email {
+    font-size: 14px;
+    max-width: 160px;
+    line-height: 1.3;
+  }
+}
+.adress-content {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 45px;
+  margin-top: 108px;
+  padding-bottom: 140px;
+}
+
+.adress-left {
+  padding-top: 320px;
+}
+
+.contact-adress {
+  margin-bottom: 40px;
+}
+
+.contact-adress p {
+  font-family: Rufina, serif;
+  font-size: 24px;
+  font-weight: bold;
+  line-height: 1.5;
+  color: #233000;
+}
+
+.btn-map {
+  background: #fff;
+  border: 1px solid #000000;
+  padding: 18px 48px;
+  transition: transform 0.3s ease;
+}
+
+.btn-text {
+  font-family: Rufina, serif;
+  font-size: 24px;
+  font-weight: bold;
+  color: #000000;
+}
+
+.btn-map:hover {
+  background-color: #233000;
+  transform: scale(1.05);
+}
+
+.btn-map:hover .btn-text {
+  color: #ffffff;
+}
+
+/* ===== Tablets ===== */
+@media (max-width: 1024px) {
+  .adress-content {
+    grid-template-columns: 1fr 1fr; /* текст зліва, картинка справа */
+    gap: 50px;
+    margin-top: 120px;
+    align-items: center; /* вирівнювання по центру */
+  }
+  .adress-right img {
+    width: 100%;
+    max-width: 380px; /* обмежуємо ширину картинки */
+    display: block;
+  }
+  .adress-left {
+    padding-top: 0;
+  }
+  .contact-adress {
+    font-size: 20px;
+    max-width: 380px;
+    line-height: 1.4;
+  }
+}
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .adress-content {
+    grid-template-columns: 1fr 1fr; /* теж зліва/справа */
+    gap: 20px;
+    margin-top: 80px;
+    align-items: center;
+  }
+  .adress-right img {
+    width: 100%;
+    max-width: 160px; /* зменшуємо картинку */
+    display: block;
+  }
+  .adress-left {
+    padding-top: 0;
+  }
+  .contact-adress {
+    font-size: 14px; /* зменшуємо текст */
+    max-width: 160px; /* щоб текст і картинка однакові */
+    line-height: 1.3;
+  }
+}
+.reservation-title {
+  text-align: center;
+  margin-bottom: 126px;
+  font-family: Rufina, serif;
+  font-size: 80px;
+  color: #000;
+  padding-top: 160px;
+}
+
+.reservation-form {
+  max-width: 100%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 35px;
+}
+
+.form-input,
+.form-select {
+  width: 100%;
+  padding: 20px 24px;
+  font-family: Lato, sans-serif;
+  font-size: 18px;
+  border: 1px solid #000;
+  background: #ebf0e4;
+}
+
+.full-width {
+  grid-column: 1/3;
+}
+
+.reservation-btn {
+  grid-column: 1/3;
+  margin-top: 60px;
+  margin-bottom: 130px;
+  display: flex;
+  justify-content: center;
+}
+
+select {
+  width: 100%;
+  height: 64px;
+  padding: 22px 24px;
+  font-family: Lato, sans-serif;
+  font-size: 16px;
+  border: 1px solid #000;
+  border-radius: 0;
+  color: #9fa0a0;
+  appearance: none;
+}
+
+.form-input option {
+  color: #233000;
+}
+
+.btn-form {
+  padding: 18px 48px;
+  background-color: #5e6600;
+  color: #fff;
+  font-family: Rufina, serif;
+  font-size: 24px;
+  border: none;
+  transition: transform 0.3s ease;
+}
+
+.btn-form:hover {
+  transform: scale(1.05);
+}
+
+/* ===== Tablets ===== */
+@media (max-width: 1024px) {
+  .reservation-title h3 {
+    font-size: 60px;
+    padding-top: 120px;
+    margin-bottom: 80px;
+  }
+  .form-input,
+  .form-select {
+    padding: 16px 20px;
+    font-size: 16px;
+  }
+  .btn-form {
+    padding: 16px 40px;
+    font-size: 20px;
+  }
+  .reservation-form {
+    gap: 25px;
+  }
+}
+/* ===== Mobile ===== */
+@media (max-width: 768px) {
+  .reservation-title h3 {
+    font-size: 36px;
+    padding-top: 80px;
+    margin-bottom: 30px;
+  }
+  .reservation-form {
+    grid-template-columns: 1fr 1fr; /* 2 колонки для рядків */
+    gap: 15px;
+  }
+  /* 1 рядок: ім'я та прізвище */
+  .form-input:nth-child(1),
+  .form-input:nth-child(2) {
+    width: 100%;
+  }
+  /* 2 рядок: email та телефон */
+  .form-input:nth-child(3),
+  .form-input:nth-child(4) {
+    width: 100%;
+  }
+  /* 4 рядок: кількість персон на всю ширину */
+  .form-select.full-width {
+    grid-column: 1/3;
+    width: 100%;
+  }
+  /* кнопка на всю ширину */
+  .reservation-btn {
+    grid-column: 1/3;
+    justify-content: center;
+  }
+  .btn-form {
+    width: 100%;
+    padding: 16px 0;
+    font-size: 18px;
+  }
+  .form-input,
+  .form-select {
+    padding: 12px 16px;
+    font-size: 16px;
+  }
+}
+/* ===== FOOTER WRAPPER ===== */
+.footer {
+  background: #233000;
+  color: #fff;
+  padding: 120px 0 60px;
+}
+
+/* ===== TOP PART ===== */
+.footer-top {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 120px;
+  align-items: start;
+}
+
+/* ===== LEFT SIDE ===== */
+.footer-left {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 120px;
+  align-items: start;
+}
+
+.footer-logo {
+  font-size: 50px;
+  font-family: Rufina, serif;
+  line-height: 1.1;
+  margin: 0;
+  color: #fff;
+  margin-top: 40px;
+}
+
+/* ===== CONTACT ===== */
+.footer-contact h4 {
+  font-size: 24px;
+  margin-bottom: 40px;
+  color: #fff;
+}
+
+.footer-contact ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-contact li {
+  font-size: 14px;
+  line-height: 1.8;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== RIGHT SIDE ===== */
+.footer-right h4 {
+  font-size: 24px;
+  margin-bottom: 42px;
+  color: #fff;
+}
+
+.footer-form {
+  display: flex;
+  gap: 20px;
+  margin-bottom: 11px;
+}
+
+.footer-form input {
+  flex: 1;
+  padding: 16px;
+  background: transparent;
+  border: 1px solid #fff;
+  color: #fff;
+}
+
+.footer-form input .placeholder {
+  color: #fff;
+}
+
+.footer-form button {
+  padding: 16px 32px;
+  background: #5e6600;
+  border: none;
+  color: #fff;
+  transition: transform 0.3s ease;
+}
+
+.footer-form button:hover {
+  transform: scale(1.05);
+}
+
+.footer-note {
+  font-size: 10px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+/* ===== LINE ===== */
+.footer-line {
+  width: 100%;
+  border-top: 1px dashed #fff;
+  margin: 100px 0 45px;
+}
+
+/* ===== BOTTOM ===== */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer-bottom p {
+  font-size: 14px;
+  color: rgba(255, 255, 255, 0.6);
+}
+
+.footer-socials {
+  display: flex;
+  gap: 24px;
+}
+
+.footer-socials img {
+  width: 20px;
+}
+
+@media (max-width: 1024px) {
+  .footer {
+    padding: 80px 0 50px;
+  }
+  .footer-top {
+    gap: 60px;
+  }
+  .footer-left {
+    gap: 60px;
+  }
+}
+@media (max-width: 768px) {
+  /* ===== TOP ===== */
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 60px;
+  }
+  /* ===== LEFT ===== */
+  .footer-left {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    text-align: start;
+  }
+  .footer-logo {
+    margin-top: 0;
+    font-size: 36px;
+  }
+  /* ===== CONTACT ===== */
+  .footer-contact h4,
+  .footer-right h4 {
+    font-size: 20px;
+    margin-bottom: 24px;
+    text-align: start;
+  }
+  /* ===== FORM ===== */
+  .footer-form {
+    flex-direction: column;
+    gap: 16px;
+  }
+  .footer-form button {
+    width: 100%;
+  }
+  .footer-note {
+    text-align: start;
+  }
+  /* ===== LINE ===== */
+  .footer-line {
+    margin: 60px 0 30px;
+  }
+  /* ===== BOTTOM ===== */
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    text-align: start;
+  }
+}/*# sourceMappingURL=style_2.css.map */

@@ -1,0 +1,155 @@
+.container-menu {
+  position: relative;
+  background: #fff;
+  overflow: hidden;
+	margin-bottom: 160px;
+}
+
+.leafs {
+  position: absolute;
+  right: 0;
+}
+
+.leafs img {
+  width: 650px;
+
+}
+
+.left {
+  max-width: 400px;
+  margin-bottom: 120px;
+	margin-top: 130px;
+}
+
+.menu {
+  font-family: Rufina, serif;
+  font-size: 80px;
+  font-weight: bold;
+  margin-bottom: 14px;
+}
+
+.subtitle {
+  font-family: Lato, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #4d4d4d;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 120px;
+  row-gap: 80px;
+}
+
+.item {
+  position: relative;
+  padding-top: 32px;
+	margin-bottom: 80px;
+}
+
+.price {
+	text-align: right;
+  position: absolute;
+	width: 100%;
+	height: 50px;
+  top: -50px;
+  background: #fff;
+  font-family: Rufina, serif;
+  font-size: 30px;
+  font-weight: 600;
+	border-bottom: 2px dashed #000;
+}
+
+.item h3 {
+  font-family: Rufina, serif;
+  font-size: 50px;
+  font-weight: 600;
+  margin-bottom: 18px;
+}
+
+.item p {
+  font-family: Lato, sans-serif;
+  font-size: 18px;
+	font-weight: 400;
+  line-height: 1.6;
+  color: #4d4d4d;
+  max-width: 450px;
+}
+
+
+
+@media (max-width: 1024px) {
+  .container-menu {
+    margin-bottom: 120px;
+  }
+
+  .menu {
+    font-size: 56px;
+  }
+
+  .menu-grid {
+    column-gap: 60px;
+    row-gap: 60px;
+  }
+
+  .item h3 {
+    font-size: 36px;
+  }
+
+  .price {
+    font-size: 24px;
+  }
+
+  .leafs img {
+    width: 450px;
+  }
+}
+
+
+
+@media (max-width: 768px) {
+  .container-menu {
+    margin-bottom: 80px;
+  }
+
+  .left {
+    margin-top: 80px;
+    margin-bottom: 60px;
+    max-width: 100%;
+  }
+
+  .menu {
+    font-size: 42px;
+  }
+
+  .subtitle {
+    font-size: 15px;
+		margin-bottom: 100px;
+  }
+
+  .menu-grid {
+    grid-template-columns: 1fr;
+    row-gap: 100px;
+  }
+
+  .item {
+    margin-bottom: 40px;
+  }
+
+  .item h3 {
+    font-size: 30px;
+  }
+
+  .item p {
+    font-size: 16px;
+  }
+
+  .price {
+    font-size: 22px;
+  }
+
+  .leafs {
+    display: none;
+  }
+}

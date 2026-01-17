@@ -1,0 +1,121 @@
+.meals-text {
+  text-align: center;
+	margin-top: 235px;
+}
+
+.title-meals span{
+	font-family: Rufina, serif;
+	font-weight: bold;
+	font-size: 80px;
+	line-height: 0.9;
+	display: block;
+	margin-bottom: 15px;
+}
+
+.text-meals {
+	font-family: Lato, serif;
+	font-weight: 400;
+	font-size: 18px;
+	color: #4d4d4d;
+}
+
+
+
+.cards {
+  display: flex;
+  gap: 45px;
+  justify-content: space-between;
+}
+
+.card {
+  flex: 1;
+  max-width: 420px;
+}
+
+.card a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.post-link {
+  position: absolute;
+  top: 24px;
+  left: 24px;
+  right: 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #5e6600;
+}
+
+.post-link h3 {
+  font-family: Rufina, serif;
+  font-size: 36px;
+  font-weight: bold;
+}
+
+.post-link span {
+  font-size: 24px;
+}
+
+.meal-image {
+	position: relative;
+	margin-bottom: 100px;
+}
+
+.meal-image img {
+  width: 100%;
+  display: block;
+}
+
+
+@media (max-width: 1024px) {
+  .meals-text {
+    margin-top: 140px;
+  }
+
+  .title-meals span {
+    font-size: 56px;
+  }
+
+  .cards {
+    gap: 30px;
+  }
+
+  .card {
+    max-width: 340px;
+  }
+
+  .post-link h3 {
+    font-size: 28px;
+  }
+
+  .post-link span {
+    font-size: 20px;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .meals-text {
+    margin-top: 120px;
+		margin-bottom: 80px;
+	}
+
+  .title-meals span {
+    font-size: 42px;
+    margin-bottom: 30px;
+  }
+
+  .text-meals {
+    font-size: 26px;
+  }
+
+  .cards {
+		width: 100%;
+    flex-direction: column;
+    gap: 15px;
+  }
+}

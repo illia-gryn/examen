@@ -1,0 +1,171 @@
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 45px;
+	padding-top: 100px;
+	margin-bottom: 140px;
+}
+
+.post-card {
+  display: flex;
+	align-items: center;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.post-meta {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+	margin-bottom: 35px;
+}
+
+.post-image img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.post-image {
+  position: relative;
+}
+
+.post-meta img {
+	width: 45px;
+}
+
+.tag {
+  position: absolute;
+  top: 9px;
+  right: 9px;
+  background: #5e6600;
+  color: #fff;
+  padding: 6px 14px;
+  font-size: 20px;
+}
+
+
+.post-meta ul {
+  display: flex;
+	justify-content: space-between;
+	align-items: flex-start;
+  gap: 24px;
+  padding: 0;
+	margin: 0;
+}
+
+.post-meta li {
+  list-style: disc;
+}
+
+.post-meta li.name {
+  list-style: none;
+}
+
+li {
+	color: #5e6600;
+}
+
+.post-content h3 {
+	max-width: 480px;
+	height: 100px;
+  margin: 0;
+	margin-bottom: 25px;
+  font-size: 36px;
+	color: #000;
+	font-weight: bold;
+	font-family: Rufina, serif;
+	border-bottom: 2px dashed #000;
+}
+
+.post-content ul .list,
+.post-content ul .name  {
+	font-size: 14px;
+	font-weight: 400;
+	font-family: Lato, serif;
+	color: #5e6600;
+	margin-top: 10px;
+}
+
+.post-content .comments {
+	font-size: 17px;
+	font-weight: bold;
+	font-family: serif;
+	color: #4d4d4d;
+	margin-bottom: 35px;
+}
+
+.post-content a {
+	font-size: 18px;
+	font-weight: 400;
+	font-family: Lato, serif;
+	color: #000;
+	line-height: 1.4px;
+	text-decoration: none;
+}
+
+
+
+@media (max-width: 1024px) {
+  .posts-grid {
+    gap: 32px;
+    padding-top: 80px;
+    margin-bottom: 100px;
+  }
+
+  .post-content h3 {
+    font-size: 28px;
+    height: auto;
+    padding-bottom: 16px;
+  }
+
+  .post-meta {
+    gap: 16px;
+    margin-bottom: 24px;
+  }
+
+  .tag {
+    font-size: 16px;
+    padding: 5px 12px;
+  }
+}
+
+
+@media (max-width: 768px) {
+  .posts-grid {
+    grid-template-columns: 1fr;
+    gap: 100px;
+    padding-top: 60px;
+    margin-bottom: 80px;
+  }
+
+  .post-card {
+    gap: 16px;
+  }
+
+  .post-meta {
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 20px;
+  }
+
+  .post-content h3 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+
+  .post-content .comments {
+    font-size: 15px;
+    margin-bottom: 24px;
+  }
+
+  .post-content a {
+    font-size: 16px;
+  }
+
+  .tag {
+    font-size: 14px;
+  }
+}
+
+

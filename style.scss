@@ -1,0 +1,39 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  font-family: Rufina, Lato, Inter, sans-serif;
+}
+
+
+.green {
+  background: #233000;
+}
+
+.container-man {
+	background: #EBF0E4;
+}
+
+.footer {
+	color: #ffffff;
+}
+
+.container {
+  margin: 0 auto;
+  max-width: 1440px;
+	padding: 0 90px;
+}
+
+@import 'header';
+@import 'first';
+@import 'second';
+@import 'menu';
+@import 'man';
+@import 'products';
+@import 'posts';
+@import 'meals';
+@import 'footer';

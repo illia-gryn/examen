@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #fff;
+  font-family: Rufina, Lato, Inter, sans-serif;
+}
+
+
+.container {
+  margin: 0 auto;
+  max-width: 1440px;
+	padding: 0 90px;
+}
+
+.reservation {
+  background-color: #ebf0e4;
+}
+
+
+
+@import 'header2';
+@import 'contact';
+@import 'email';
+@import 'adress';
+@import 'form';
+@import 'footer2';
